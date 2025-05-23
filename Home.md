@@ -9,4 +9,6 @@ Explain the goal of this documentation or the problem it solves.
 ## 🧱 local environment setup
 (Include diagrams or descriptions of system components and data flow.)
 
-## relatant links
+## system diagram or workflow chart
+
+## relevant links
