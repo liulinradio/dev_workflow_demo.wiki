@@ -3,10 +3,10 @@
 ## 📝 Overview
 Briefly describe what this page or project is about.
 
-## 🎯 Purpose
+## 🎯 Purpose / customer department
 Explain the goal of this documentation or the problem it solves.
 
-## 🧱 Architecture / System Design
+## 🧱 local environment setup
 (Include diagrams or descriptions of system components and data flow.)
 
-
+## relatant links
